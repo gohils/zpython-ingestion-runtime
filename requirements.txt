@@ -1,0 +1,4 @@
+pandas==2.3.0
+pyarrow==21.0.0
+google-cloud-bigquery==3.35.0
+requests==2.32.4
